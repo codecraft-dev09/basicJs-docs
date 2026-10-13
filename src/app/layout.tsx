@@ -4,6 +4,8 @@ import "@/styles/globals.css";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { siteConfig } from "@/config/site";
+import { QueryProvider } from "@/providers/QueryProvider";
+import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,11 +29,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <Header />
-        <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col px-4 py-10">
-          {children}
-        </main>
-        <Footer />
+        <QueryProvider>
+          <Header />
+          <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col px-4 py-10">
+            {children}
+          </main>
+          <Footer />
+
+          <ReactQueryDevtools />
+        </QueryProvider>
       </body>
     </html>
   );

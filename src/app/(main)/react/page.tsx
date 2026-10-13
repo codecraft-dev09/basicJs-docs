@@ -3,6 +3,7 @@
 import Counter from "@/features/react/problems/counter";
 import Debounce from "@/features/react/problems/debounce";
 import ProductListManage from "@/features/react/problems/product-list-search-pagination";
+import TanStackQuery from "@/features/react/problems/tanstack-query";
 
 export default function ReactPage() {
   return (
@@ -11,7 +12,8 @@ export default function ReactPage() {
       {/* <Debounce /> */}
       {/* <Counter /> */}
 
-      <ProductListManage />
+      {/* <ProductListManage /> */}
+      <TanStackQuery />
     </div>
   );
 }
