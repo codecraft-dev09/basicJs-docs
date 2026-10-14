@@ -2,8 +2,10 @@
 
 import Counter from "@/features/react/problems/counter";
 import Debounce from "@/features/react/problems/debounce";
+import ImageSlider from "@/features/react/problems/image-slider";
 import ProductListManage from "@/features/react/problems/product-list-search-pagination";
-import TanStackQuery from "@/features/react/problems/tanstack-query";
+import TanStackQueryWithDebounce from "@/features/react/problems/tanstack-query-with-debounce";
+import TanStackQueryWithoutDebounce from "@/features/react/problems/tanstack-query-without-debounce";
 
 export default function ReactPage() {
   return (
@@ -13,7 +15,9 @@ export default function ReactPage() {
       {/* <Counter /> */}
 
       {/* <ProductListManage /> */}
-      <TanStackQuery />
+      {/* <TanStackQueryWithDebounce />
+      <TanStackQueryWithoutDebounce /> */}
+      <ImageSlider />
     </div>
   );
 }
